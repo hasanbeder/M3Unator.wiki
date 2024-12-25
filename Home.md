@@ -4,28 +4,28 @@ Welcome to the M3Unator wiki! Here you'll find detailed information about using 
 
 ## Contents
 
-1. [Getting Started](Getting-Started.md)
+1. [Getting Started](Getting-Started)
    - Installation guide
    - Basic usage
    - Quick tips
 
-2. [Using M3Unator](Using-M3Unator.md)
+2. [Using M3Unator](Using-M3Unator)
    - Interface overview
    - Configuration options
    - Scanning directories
    - Creating playlists
 
-3. [Playlist Formats](Playlist-Formats.md)
+3. [Playlist Formats](Playlist-Formats)
    - M3U vs M3U8
    - Basic examples
    - Common use cases
 
-4. [Troubleshooting](Troubleshooting.md)
+4. [Troubleshooting](Troubleshooting)
    - Common issues
    - Solutions
    - Performance tips
 
-5. [Advanced Usage](Advanced-Usage.md)
+5. [Advanced Usage](Advanced-Usage)
    - Recursive scanning
    - Custom configurations
    - Best practices
